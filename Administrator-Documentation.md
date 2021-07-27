@@ -1,4 +1,0 @@
-This document contains instructions on how to navigate a Project-COMP3340™ distribution as an administrator. You will learn the ins and outs of how to use our codebase's administrator interface to safely and securely manage and use the distribution's admin-only features.
-
-## Registration
-As an administrator, registration is specifically done as a manually-created database record in the `admins` table. This is for security purposes, as providing a client-facing interface to register in our system poses an incredibly high risk to the system's security and integrity. The reason for this policy choice is to ensure that any person with admin power already has write access to the system's internal database. This provides excellent security since admin controls can directly modify user data and city records.
